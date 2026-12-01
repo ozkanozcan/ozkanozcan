@@ -12,7 +12,7 @@
       "rows": [
         [
           "OS",
-          "macOS, Ubuntu Server"
+          "macOS, Windows, Ubuntu Server, Debian, AlmaLinux"
         ],
         [
           "Uptime",
@@ -32,7 +32,7 @@
         ],
         [
           "IDE",
-          "PhpStorm, VS Code, Claude Code"
+          "PhpStorm, VS Code, Claude Code, SQLOZ"
         ]
       ]
     },
@@ -61,12 +61,16 @@
       "title": null,
       "rows": [
         [
-          "Open.Source",
-          "laravel-telegram, isbank-3d-sanal-pos"
+          "Open.Source.Laravel",
+          "telegram, whatsapp, 404to301"
         ],
         [
           "Hobbies.Software",
           "Laravel paketleri, otomasyon"
+        ],
+        [
+          "Hobbies.OpenSource",
+          "Türkçe çeviri katkıları"
         ]
       ]
     },
