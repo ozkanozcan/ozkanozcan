@@ -14,6 +14,10 @@
 - **[Kestra](https://github.com/kestra-io/kestra/pull/23241)** - Turkish as a supported UI language
 - **[LocalAI](https://github.com/mudler/LocalAI/pull/13519)** - Turkish translation for the React UI and add-ons
 - **[FastGPT](https://github.com/labring/FastGPT/pull/8549)** - Turkish (tr-TR) translation
+- **[smcFanControl](https://github.com/wolffcatskyy/smcFanControl/pull/33)** - Turkish translation update
+- **[Shopper](https://github.com/shopperlabs/shopper/pull/103)** - Turkish translation
+- **[Air Datepicker](https://github.com/t1m0n/air-datepicker/pull/447)** - Turkish translation
+- **[MonitorControl](https://github.com/MonitorControl/MonitorControl/pull/699)** - Turkish translation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozkanozcan/ozkanozcan/main/pacman_dark.svg">
