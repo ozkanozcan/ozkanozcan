@@ -45,7 +45,7 @@
       "rows": [
         [
           "Languages.Programming",
-          "PHP, JavaScript, Rust, Swift"
+          "PHP, JS, Go, Rust, Swift"
         ],
         [
           "Languages.Web",
@@ -71,6 +71,10 @@
         [
           "Open.Source.Rust",
           "OzSuite: Laravel Rust packages"
+        ],
+        [
+          "Open.Source.Go",
+          "OzSuite: Go + Laravel Go packages"
         ],
         [
           "Hobbies.Software",
