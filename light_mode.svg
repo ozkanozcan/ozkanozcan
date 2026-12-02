@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1000px" height="592px" viewBox="0 0 1000 592" font-family="ConsolasFallback,Consolas,Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000px" height="612px" viewBox="0 0 1000 612" font-family="ConsolasFallback,Consolas,Menlo,monospace">
 <style>
 @font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; size-adjust: 109%; }
 .key {fill: #D9230F;}
@@ -10,41 +10,41 @@ text, tspan {white-space: pre;}
 @keyframes blink { 50% { opacity: 0; } }
 .cursor { animation: blink 1.1s step-end infinite; }
 </style>
-<rect x="0.5" y="0.5" width="999" height="591" fill="#f6f8fa" stroke="#d0d7de" rx="15"/>
+<rect x="0.5" y="0.5" width="999" height="611" fill="#f6f8fa" stroke="#d0d7de" rx="15"/>
 <text fill="#24292f" font-size="11.5px">
-<tspan x="20" y="94.40"></tspan>
-<tspan x="20" y="107.20"></tspan>
-<tspan x="20" y="120.00"></tspan>
-<tspan x="20" y="132.80">                     .......</tspan>
-<tspan x="20" y="145.60">          ...   ...:::-------:..    ..</tspan>
-<tspan x="20" y="158.40">         .....::--====++++++++==-::.:.</tspan>
-<tspan x="20" y="171.20">        ....:-==+++++***********++=-:.::.</tspan>
-<tspan x="20" y="184.00">      .-:.:-==+++******#####*###***++-:+=:</tspan>
-<tspan x="20" y="196.80">      ==::==++++*******#####**#*******-+++:</tspan>
-<tspan x="20" y="209.60">      =::==+++********########%%%%%##**++=-</tspan>
-<tspan x="20" y="222.40">..:::-=-=+++*###%%%%%%%%%%@@@@%#****++++=--     =#</tspan>
-<tspan x="20" y="235.20">@%@@@*:=+****+====++*####*+=:.      :=::::-      -</tspan>
-<tspan x="20" y="248.00">%#@@@%-----:...::..:. ... .+++-*  .:::... :</tspan>
-<tspan x="20" y="260.80">%##%@@*...+-:-+**++*. .:+-.-.::.  .     :.=-</tspan>
-<tspan x="20" y="273.60">.-#%%@%-......        .*%%+          .. +:-==</tspan>
-<tspan x="20" y="286.40">  =%%%=*+=            *%%%@#.         .=#==++</tspan>
-<tspan x="20" y="299.20"> =##%%+++#-         .*%#%%%%#-:::::-=#@%#+=*+</tspan>
-<tspan x="20" y="312.00">      *#*#%%*+==+***###%%@@%###@@@@@@@@%#++*:</tspan>
-<tspan x="20" y="324.80">       #%*#@@@@@@@#*#%#*##*=*#**#%@@@@%##++#</tspan>
-<tspan x="20" y="337.60">        %##%%@@@%##%%*-=++==-*%@%%%%%%%#*++=</tspan>
-<tspan x="20" y="350.40">        +@#%%@@%%%@@@%%@@%@@@@@@@%%##%%##*:</tspan>
-<tspan x="20" y="363.20">         :*%%@%%%%%%%@@%%%%%##**++*#%%%##*</tspan>
-<tspan x="20" y="376.00">          .@%@@%%#+******+****++**##%@##*= :</tspan>
-<tspan x="20" y="388.80">           -@%@@%%%%%%%%%#######%@%%#***=: :</tspan>
-<tspan x="20" y="401.60">            =@#%%@@@@%%###****#%%%%#+++==..-</tspan>
-<tspan x="20" y="414.40">             *%##%@@@@@@@@@@@@@@@@%+=+==:</tspan>
-<tspan x="20" y="427.20">           . .#%%#%@@@@@@@@@@@@@@%*===-=.</tspan>
-<tspan x="20" y="440.00">              -%%@%%%@@@@%%%%%#*+====-=+:</tspan>
-<tspan x="20" y="452.80">               @##%%%##**+=====--===-+*=</tspan>
-<tspan x="20" y="465.60">               :%@%%######**++=====*##=.</tspan>
-<tspan x="20" y="478.40">                 =%@@@%##******#%@@@*-</tspan>
-<tspan x="20" y="491.20">                   :-*%@@@@@@@@@@#-.</tspan>
-<tspan x="20" y="504.00">                       .:=#@@*=:</tspan>
+<tspan x="20" y="104.40"></tspan>
+<tspan x="20" y="117.20"></tspan>
+<tspan x="20" y="130.00"></tspan>
+<tspan x="20" y="142.80">                     .......</tspan>
+<tspan x="20" y="155.60">          ...   ...:::-------:..    ..</tspan>
+<tspan x="20" y="168.40">         .....::--====++++++++==-::.:.</tspan>
+<tspan x="20" y="181.20">        ....:-==+++++***********++=-:.::.</tspan>
+<tspan x="20" y="194.00">      .-:.:-==+++******#####*###***++-:+=:</tspan>
+<tspan x="20" y="206.80">      ==::==++++*******#####**#*******-+++:</tspan>
+<tspan x="20" y="219.60">      =::==+++********########%%%%%##**++=-</tspan>
+<tspan x="20" y="232.40">..:::-=-=+++*###%%%%%%%%%%@@@@%#****++++=--     =#</tspan>
+<tspan x="20" y="245.20">@%@@@*:=+****+====++*####*+=:.      :=::::-      -</tspan>
+<tspan x="20" y="258.00">%#@@@%-----:...::..:. ... .+++-*  .:::... :</tspan>
+<tspan x="20" y="270.80">%##%@@*...+-:-+**++*. .:+-.-.::.  .     :.=-</tspan>
+<tspan x="20" y="283.60">.-#%%@%-......        .*%%+          .. +:-==</tspan>
+<tspan x="20" y="296.40">  =%%%=*+=            *%%%@#.         .=#==++</tspan>
+<tspan x="20" y="309.20"> =##%%+++#-         .*%#%%%%#-:::::-=#@%#+=*+</tspan>
+<tspan x="20" y="322.00">      *#*#%%*+==+***###%%@@%###@@@@@@@@%#++*:</tspan>
+<tspan x="20" y="334.80">       #%*#@@@@@@@#*#%#*##*=*#**#%@@@@%##++#</tspan>
+<tspan x="20" y="347.60">        %##%%@@@%##%%*-=++==-*%@%%%%%%%#*++=</tspan>
+<tspan x="20" y="360.40">        +@#%%@@%%%@@@%%@@%@@@@@@@%%##%%##*:</tspan>
+<tspan x="20" y="373.20">         :*%%@%%%%%%%@@%%%%%##**++*#%%%##*</tspan>
+<tspan x="20" y="386.00">          .@%@@%%#+******+****++**##%@##*= :</tspan>
+<tspan x="20" y="398.80">           -@%@@%%%%%%%%%#######%@%%#***=: :</tspan>
+<tspan x="20" y="411.60">            =@#%%@@@@%%###****#%%%%#+++==..-</tspan>
+<tspan x="20" y="424.40">             *%##%@@@@@@@@@@@@@@@@%+=+==:</tspan>
+<tspan x="20" y="437.20">           . .#%%#%@@@@@@@@@@@@@@%*===-=.</tspan>
+<tspan x="20" y="450.00">              -%%@%%%@@@@%%%%%#*+====-=+:</tspan>
+<tspan x="20" y="462.80">               @##%%%##**+=====--===-+*=</tspan>
+<tspan x="20" y="475.60">               :%@%%######**++=====*##=.</tspan>
+<tspan x="20" y="488.40">                 =%@@@%##******#%@@@*-</tspan>
+<tspan x="20" y="501.20">                   :-*%@@@@@@@@@@#-.</tspan>
+<tspan x="20" y="514.00">                       .:=#@@*=:</tspan>
 </text>
 <text fill="#24292f" font-size="16px">
 <tspan x="430" y="50"><tspan class="title">ozkan@ozcan</tspan> <tspan class="cc">--------------------------------------------</tspan></tspan>
@@ -56,23 +56,24 @@ text, tspan {white-space: pre;}
 <tspan x="430" y="170"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">PhpStorm, VS Code, Claude Code, SQLOZ</tspan></tspan>
 <tspan x="430" y="190"><tspan class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> . </tspan><tspan class="value">Open to work - freelance / full-time, remote</tspan></tspan>
 <tspan x="430" y="210"><tspan class="cc">--------------------------------------------------------</tspan></tspan>
-<tspan x="430" y="230"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">PHP, JavaScript, Rust, Swift</tspan></tspan>
+<tspan x="430" y="230"><tspan class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">PHP, JS, Go, Rust, Swift</tspan></tspan>
 <tspan x="430" y="250"><tspan class="cc">. </tspan><tspan class="key">Languages.Web</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">HTML, CSS, Blade, SQL</tspan></tspan>
 <tspan x="430" y="270"><tspan class="cc">. </tspan><tspan class="key">Frameworks</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">Laravel, Livewire, Vue, Nuxt, Tailwind</tspan></tspan>
 <tspan x="430" y="290"><tspan class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Turkish, English</tspan></tspan>
 <tspan x="430" y="310"><tspan class="cc">--------------------------------------------------------</tspan></tspan>
 <tspan x="430" y="330"><tspan class="cc">. </tspan><tspan class="key">Open.Source.Laravel</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">telegram, whatsapp, 404to301</tspan></tspan>
 <tspan x="430" y="350"><tspan class="cc">. </tspan><tspan class="key">Open.Source.Rust</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">OzSuite: Laravel Rust packages</tspan></tspan>
-<tspan x="430" y="370"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Software</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Laravel packages, automation</tspan></tspan>
-<tspan x="430" y="390"><tspan class="cc">. </tspan><tspan class="key">Hobbies.OpenSource</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Turkish translations</tspan></tspan>
-<tspan x="430" y="410">- <tspan class="title">Contact</tspan> <tspan class="cc">----------------------------------------------</tspan></tspan>
-<tspan x="430" y="430"><tspan class="cc">. </tspan><tspan class="key">Web</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">ozkanozcan.com</tspan></tspan>
-<tspan x="430" y="450"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">@ozkanozcan</tspan></tspan>
-<tspan x="430" y="470"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">github.com/ozkanozcan</tspan></tspan>
-<tspan x="430" y="490">- <tspan class="title">GitHub Stats</tspan> <tspan class="cc">-----------------------------------------</tspan></tspan>
-<tspan x="430" y="510"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">23</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">10</tspan></tspan>
-<tspan x="430" y="530"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">9.123</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">19</tspan></tspan>
-<tspan x="430" y="550"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">9.212</tspan> | <tspan class="key">2026</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">5.184</tspan></tspan>
-<tspan x="430" y="570" class="key">❯ </tspan><tspan class="cursor" fill="#24292f">█</tspan>
+<tspan x="430" y="370"><tspan class="cc">. </tspan><tspan class="key">Open.Source.Go</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">OzSuite: Go + Laravel Go packages</tspan></tspan>
+<tspan x="430" y="390"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Software</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Laravel packages, automation</tspan></tspan>
+<tspan x="430" y="410"><tspan class="cc">. </tspan><tspan class="key">Hobbies.OpenSource</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Turkish translations</tspan></tspan>
+<tspan x="430" y="430">- <tspan class="title">Contact</tspan> <tspan class="cc">----------------------------------------------</tspan></tspan>
+<tspan x="430" y="450"><tspan class="cc">. </tspan><tspan class="key">Web</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">ozkanozcan.com</tspan></tspan>
+<tspan x="430" y="470"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">@ozkanozcan</tspan></tspan>
+<tspan x="430" y="490"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">github.com/ozkanozcan</tspan></tspan>
+<tspan x="430" y="510">- <tspan class="title">GitHub Stats</tspan> <tspan class="cc">-----------------------------------------</tspan></tspan>
+<tspan x="430" y="530"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">45</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">11</tspan></tspan>
+<tspan x="430" y="550"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">9.240</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">19</tspan></tspan>
+<tspan x="430" y="570"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">9.351</tspan> | <tspan class="key">2026</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">5.323</tspan></tspan>
+<tspan x="430" y="590" class="key">❯ </tspan><tspan class="cursor" fill="#24292f">█</tspan>
 </text>
 </svg>
