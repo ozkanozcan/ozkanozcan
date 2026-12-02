@@ -1,6 +1,6 @@
-"""profile.json'daki 'links' listesinden piksel-art bağlantı butonları üretir.
+"""Generates pixel-art link buttons from the 'links' list in profile.json.
 
-Her bağlantı için link_<n>_dark.svg ve link_<n>_light.svg yazar (n = 1, 2, 3...).
+Writes link_<n>_dark.svg and link_<n>_light.svg for each link (n = 1, 2, 3...).
 """
 import json
 from html import escape
@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "profile.json").read_text())
 
-PX = 3  # bir "piksel"in boyutu
+PX = 3  # size of one "pixel"
 W, H = 330, 60
 
 THEMES = {
@@ -17,7 +17,7 @@ THEMES = {
     "light": {"bg": "#f6f8fa", "border": "#d0d7de", "text": "#24292f"},
 }
 
-# 11x9 piksel ikonlar ('#' = dolu)
+# 11x9 pixel icons ('#' = filled)
 ICONS = {
     "globe": [
         "...#####...",
@@ -67,7 +67,7 @@ ICONS = {
 
 
 def pixel_box(x, y, w, h, fill):
-    """Köşeleri bir piksel kırpılmış kutu."""
+    """Box with one-pixel cut corners."""
     return (
         f'<path d="M{x + PX} {y}h{w - 2 * PX}v{PX}h{PX}v{h - 2 * PX}h-{PX}v{PX}'
         f'h-{w - 2 * PX}v-{PX}h-{PX}v-{h - 2 * PX}h{PX}z" fill="{fill}"/>'
@@ -118,7 +118,7 @@ def main():
     for i, link in enumerate(CONFIG["links"], 1):
         for theme in THEMES:
             (ROOT / f"link_{i}_{theme}.svg").write_text(build(link, theme, CONFIG["accent"][theme]))
-    print(f"{len(CONFIG['links'])} buton yazıldı")
+    print(f"{len(CONFIG['links'])} buttons written")
 
 
 if __name__ == "__main__":

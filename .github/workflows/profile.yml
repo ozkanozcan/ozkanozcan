@@ -1,10 +1,10 @@
-# Profil kartını (dark_mode.svg / light_mode.svg), bağlantı butonlarını ve
-# Pac-Man katkı grafiğini her gün yeniden üretip repoya commit'ler.
-name: Profili Güncelle
+# Regenerates the profile card (dark_mode.svg / light_mode.svg), the link buttons
+# and the Pac-Man contribution graph every day and commits them to the repo.
+name: Update profile
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # her gün 07:00 (TR)
+    - cron: "0 4 * * *"   # every day at 07:00 Istanbul time
   workflow_dispatch:
   push:
     branches: [main]
@@ -33,34 +33,34 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: GitHub istatistiklerini çek
+      - name: Fetch GitHub statistics
         env:
-          # Özel repo katkılarını da saymak için read:user yetkili bir PAT'i
-          # STATS_TOKEN secret'ı olarak ekleyebilirsin; yoksa public veriler kullanılır.
+          # To also count private repo contributions, add a PAT with read:user scope
+          # as the STATS_TOKEN secret; otherwise public data is used.
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python tools/fetch_stats.py
 
-      - name: Kartı ve butonları üret
+      - name: Build card and buttons
         run: |
           python tools/build_card.py
           python tools/build_links.py
 
-      - name: Pac-Man katkı grafiğini üret
+      - name: Generate Pac-Man contribution graph
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
 
-      - name: Pac-Man SVG'lerini köke taşı
+      - name: Move Pac-Man SVGs to the root
         run: |
           cp dist/pacman-contribution-graph.svg pacman_light.svg
           cp dist/pacman-contribution-graph-dark.svg pacman_dark.svg
           rm -rf dist
 
-      - name: Bu sırada gelen commit'lerin üstüne al
+      - name: Rebase onto commits pushed in the meantime
         run: git pull --rebase --autostash origin main
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: profil kartını güncelle"
+          commit_message: "chore: update profile card"
           branch: main
           file_pattern: "*.svg cache/*.json"

@@ -1,7 +1,7 @@
-"""GitHub GraphQL API'den kart istatistiklerini çekip cache/stats.json'a yazar.
+"""Fetches card statistics from the GitHub GraphQL API and writes them to cache/stats.json.
 
-GITHUB_TOKEN ortam değişkeni gerekir (Actions'ta otomatik gelir).
-Sadece standart kütüphane kullanır.
+Requires the GITHUB_TOKEN environment variable (provided automatically in Actions).
+Uses only the standard library.
 """
 import json
 import os
@@ -27,7 +27,7 @@ def gql(query, variables):
     with urllib.request.urlopen(req, timeout=30) as r:
         body = json.load(r)
     if "errors" in body:
-        raise SystemExit(f"GraphQL hatası: {body['errors']}")
+        raise SystemExit(f"GraphQL error: {body['errors']}")
     return body["data"]
 
 

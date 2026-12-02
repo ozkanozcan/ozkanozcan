@@ -1,6 +1,6 @@
 """profile.json + assets/ascii-art*.txt + cache/stats.json -> dark_mode.svg / light_mode.svg
 
-Neofetch tarzı terminal kartı: solda ASCII portre, sağda nokta dolgulu anahtar/değer satırları.
+Neofetch-style terminal card: ASCII portrait on the left, dotted key/value lines on the right.
 """
 import json
 from datetime import datetime, timezone
@@ -22,13 +22,17 @@ THEMES = {
 }
 
 WIDTH = 1000
-COLS = 56              # sağ sütunun karakter genişliği
+COLS = 56              # character width of the right column
 FONT = 16
 LINE = 20
 RIGHT_X = 430
 TOP = 36
 ART_FONT = 11.5
 ART_LINE = 12.8
+
+
+def plural(n, word):
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
 
 
 def uptime(created_at):
@@ -40,7 +44,7 @@ def uptime(created_at):
         months -= 1
         days += 30
     y, m = divmod(months, 12)
-    return f"{y} yıl, {m} ay, {days} gün"
+    return f"{plural(y, 'year')}, {plural(m, 'month')}, {plural(days, 'day')}"
 
 
 def fmt(n):
@@ -48,7 +52,7 @@ def fmt(n):
 
 
 def kv(key, value):
-    """'. Key: ........ value' satırını tspan'lere böler."""
+    """Splits a '. Key: ........ value' line into tspans."""
     head = f". {key}:"
     dots = COLS - len(head) - len(value) - 2
     dots = "." * max(dots, 1)
@@ -59,7 +63,7 @@ def kv(key, value):
 
 
 def kv_pair(k1, v1, k2, v2):
-    """İki istatistiği tek satırda gösterir: '. Repos: .. 99 | Stars: ..... 10'"""
+    """Shows two stats on one line: '. Repos: .. 99 | Stars: ..... 10'"""
     half = COLS // 2 - 2
     left_dots = "." * max(half - len(k1) - len(v1) - 5, 1)
     right_dots = "." * max(COLS - half - 3 - len(k2) - len(v2) - 3, 1)
@@ -73,14 +77,14 @@ def kv_pair(k1, v1, k2, v2):
 
 def header(title):
     if title is None:
-        return f'<tspan class="cc">{"—" * COLS}</tspan>'
+        return f'<tspan class="cc">{"-" * COLS}</tspan>'
     rest = COLS - len(title) - 3
-    return f'- <tspan class="title">{escape(title)}</tspan> <tspan class="cc">{"—" * rest}</tspan>'
+    return f'- <tspan class="title">{escape(title)}</tspan> <tspan class="cc">{"-" * rest}</tspan>'
 
 
 def right_lines(stats):
     prompt = CONFIG["prompt"]
-    lines = [f'<tspan class="title">{escape(prompt)}</tspan> <tspan class="cc">{"—" * (COLS - len(prompt) - 1)}</tspan>']
+    lines = [f'<tspan class="title">{escape(prompt)}</tspan> <tspan class="cc">{"-" * (COLS - len(prompt) - 1)}</tspan>']
     for i, section in enumerate(CONFIG["sections"]):
         if i > 0 or section["title"]:
             lines.append(header(section["title"]) if section["title"] or i > 0 else "")
@@ -89,7 +93,7 @@ def right_lines(stats):
             lines += [
                 kv_pair("Repos", fmt(stats["repos"]), "Stars", fmt(stats["stars"])),
                 kv_pair("Commits", fmt(stats["commits"]), "Followers", fmt(stats["followers"])),
-                kv_pair("Katkı", fmt(stats["contributions"]), str(year), fmt(stats["contributions_this_year"])),
+                kv_pair("Contributions", fmt(stats["contributions"]), str(year), fmt(stats["contributions_this_year"])),
             ]
             continue
         for key, value in section["rows"]:
@@ -133,7 +137,7 @@ def build(theme_name, stats):
     out.append(f'<text fill="{t["text"]}" font-size="{FONT}px">')
     for i, row in enumerate(lines):
         out.append(f'<tspan x="{RIGHT_X}" y="{TOP + 14 + i * LINE}">{row}</tspan>')
-    # Terminal hissi: son satırın altında yanıp sönen imleç.
+    # Terminal feel: a blinking cursor below the last line.
     y = TOP + 14 + len(lines) * LINE
     out.append(f'<tspan x="{RIGHT_X}" y="{y}" class="key">❯ </tspan><tspan class="cursor" fill="{t["text"]}">█</tspan>')
     out.append("</text>")
@@ -145,7 +149,7 @@ def main():
     stats = json.loads((ROOT / "cache/stats.json").read_text())
     for name in THEMES:
         (ROOT / f"{name}_mode.svg").write_text(build(name, stats))
-    print("dark_mode.svg, light_mode.svg yazıldı")
+    print("dark_mode.svg, light_mode.svg written")
 
 
 if __name__ == "__main__":

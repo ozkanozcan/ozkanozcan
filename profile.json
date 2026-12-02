@@ -24,7 +24,7 @@
         ],
         [
           "Location",
-          "İstanbul, Türkiye"
+          "Istanbul, Turkey"
         ],
         [
           "Kernel",
@@ -45,7 +45,7 @@
       "rows": [
         [
           "Languages.Programming",
-          "PHP, JavaScript, Python, Swift"
+          "PHP, JavaScript, Rust, Swift"
         ],
         [
           "Languages.Web",
@@ -57,7 +57,7 @@
         ],
         [
           "Languages.Real",
-          "Türkçe, English"
+          "Turkish, English"
         ]
       ]
     },
@@ -69,12 +69,16 @@
           "telegram, whatsapp, 404to301"
         ],
         [
+          "Open.Source.Rust",
+          "OzSuite: Laravel Rust packages"
+        ],
+        [
           "Hobbies.Software",
-          "Laravel paketleri, otomasyon"
+          "Laravel packages, automation"
         ],
         [
           "Hobbies.OpenSource",
-          "Türkçe çeviri katkıları"
+          "Turkish translations"
         ]
       ]
     },
@@ -112,7 +116,7 @@
       "url": "https://x.com/ozkanozcan"
     },
     {
-      "label": "E-POSTA",
+      "label": "EMAIL",
       "icon": "mail",
       "url": "mailto:ozkanozcan@gmail.com"
     }

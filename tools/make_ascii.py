@@ -1,7 +1,7 @@
-"""Bir fotoğrafı karttaki ASCII portreye çevirir (tek seferlik; çıktı assets/ altına yazılır).
+"""Converts a photo into the ASCII portrait on the card (one-off; output goes to assets/).
 
-Kullanım: python tools/make_ascii.py foto.jpg [--crop x0,y0,x1,y1] [--cols 58]
-Pillow gerekir: pip install pillow
+Usage: python tools/make_ascii.py foto.jpg [--crop x0,y0,x1,y1] [--cols 58]
+Requires Pillow: pip install pillow
 """
 import argparse
 from pathlib import Path
@@ -9,7 +9,7 @@ from pathlib import Path
 from PIL import Image, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
-# Koyudan açığa: koyu temada parlak pikseller yoğun karakter olur.
+# Dark to light: on a dark theme, bright pixels become dense characters.
 RAMP = " .:-=+*#%@"
 
 
@@ -17,7 +17,7 @@ def convert(img, cols, invert, gamma=1.8):
     img = ImageOps.grayscale(img)
     img = ImageOps.autocontrast(img, cutoff=2)
     img = img.filter(ImageFilter.SHARPEN)
-    # Monospace karakterler yaklaşık 2 kat uzun; satır sayısını yarıya indir.
+    # Monospace characters are about twice as tall as wide, so halve the row count.
     rows = round(img.height / img.width * cols * 0.5)
     img = img.resize((cols, rows), Image.LANCZOS)
     lines = []
