@@ -49,7 +49,7 @@ text, tspan {white-space: pre;}
 <text fill="#c9d1d9" font-size="16px">
 <tspan x="430" y="50"><tspan class="title">ozkan@ozcan</tspan> <tspan class="cc">--------------------------------------------</tspan></tspan>
 <tspan x="430" y="70"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> . </tspan><tspan class="value">macOS, Windows, Ubuntu Server, Debian, AlmaLinux</tspan></tspan>
-<tspan x="430" y="90"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">16 years, 2 months, 2 days</tspan></tspan>
+<tspan x="430" y="90"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">16 years, 2 months, 3 days</tspan></tspan>
 <tspan x="430" y="110"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Özcan Yazılım</tspan></tspan>
 <tspan x="430" y="130"><tspan class="cc">. </tspan><tspan class="key">Location</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">Istanbul, Turkey</tspan></tspan>
 <tspan x="430" y="150"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Full Stack Developer</tspan></tspan>
@@ -71,9 +71,9 @@ text, tspan {white-space: pre;}
 <tspan x="430" y="470"><tspan class="cc">. </tspan><tspan class="key">X</tspan>:<tspan class="cc"> ....................................... </tspan><tspan class="value">@ozkanozcan</tspan></tspan>
 <tspan x="430" y="490"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">github.com/ozkanozcan</tspan></tspan>
 <tspan x="430" y="510">- <tspan class="title">GitHub Stats</tspan> <tspan class="cc">-----------------------------------------</tspan></tspan>
-<tspan x="430" y="530"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">45</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">11</tspan></tspan>
-<tspan x="430" y="550"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">9.283</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">19</tspan></tspan>
-<tspan x="430" y="570"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">9.398</tspan> | <tspan class="key">2026</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">5.370</tspan></tspan>
+<tspan x="430" y="530"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">63</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> ................. </tspan><tspan class="value">12</tspan></tspan>
+<tspan x="430" y="550"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">9.364</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">19</tspan></tspan>
+<tspan x="430" y="570"><tspan class="cc">. </tspan><tspan class="key">Contributions</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">9.524</tspan> | <tspan class="key">2026</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">5.496</tspan></tspan>
 <tspan x="430" y="590" class="key">❯ </tspan><tspan class="cursor" fill="#c9d1d9">█</tspan>
 </text>
 </svg>
