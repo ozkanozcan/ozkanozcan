@@ -22,11 +22,11 @@
 
 ### Laravel Rust Packages
 
-**[OzSuite](https://github.com/ozkanozcan/laravel-rust-packages)** - open-source packages for Laravel Rust: notification channels (Telegram, WhatsApp, Twilio, NetGSM, İleti Merkezi), mail drivers, QR codes, barcodes, Sqids/Hashids, captcha, GeoIP, breadcrumbs, slugs and 404 redirects.
+**[OzSuite](https://github.com/ozkanozcan/laravel-rust-packages)** - open-source packages for Laravel Rust: notification channels (Telegram, WhatsApp, Twilio, NetGSM, İleti Merkezi, Mutlucell, FCM), mail drivers, payments (PayPal, Mollie, PayTR), captcha, HTML purifier, QR codes and barcodes, GeoIP and geocoding, Sqids/Hashids, roles and permissions, GraphQL, model tools (revisions, filters, query cache), breadcrumbs, slugs and 404 redirects.
 
 ### Go Packages
 
-**[OzSuite for Go](https://github.com/ozkanozcan/ozsuite-go)** - Turkey-specific integrations for Go and Laravel Go: NetGSM, İleti Merkezi and Mutlucell SMS, Telegram, WhatsApp Business Cloud and Turkey location data. Standard-library core modules for any Go app, with thin Laravel Go adapters.
+**[OzSuite for Go](https://github.com/ozkanozcan/ozsuite-go)** - the same family for Go and Laravel Go: notification channels (Telegram, WhatsApp, Twilio, NetGSM, İleti Merkezi, Mutlucell, FCM), payments (PayPal, Mollie), captcha, HTML purifier, QR codes and barcodes, GeoIP and geocoding, roles and permissions, GraphQL, model tools and Turkey location data. Standard-library core modules for any Go app, with thin Laravel Go adapters.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozkanozcan/ozkanozcan/main/pacman_dark.svg">
